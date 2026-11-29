@@ -1,0 +1,591 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Emotia | Speech Emotion Recognition</title>
+
+    <meta name="description"
+        content="Discover the emotions hidden in your voice with Emotia AI.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="starfield"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- NAVIGATION -->
+    <header class="navbar" id="home">
+
+        <a class="brand" href="#home">
+            <span class="brand-wave">∿</span>
+            <span>EMOTIA<span class="brand-dot">.</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#detect">Detect Emotion</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#detect" class="nav-cta">
+            Try Emotia ↗
+        </a>
+
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-wave wave-back"></div>
+            <div class="hero-wave wave-front"></div>
+
+            <div class="hero-copy">
+
+                <div class="eyebrow">
+                    <span>✦ ✦</span>
+                    SPEECH EMOTION RECOGNITION
+                </div>
+
+                <h1>
+                    Every <span>Voice Has</span><br>
+                    <span class="gradient-text">A Feeling</span><b class="blue-dot">.</b>
+                </h1>
+
+                <p>
+                    Discover the emotions hidden in your voice.
+                    Emotia uses Artificial Intelligence to understand
+                    the feelings behind spoken words.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#detect" class="button button-primary">
+                        Discover Your Emotion ↗
+                    </a>
+
+                    <a href="#about" class="button button-outline">
+                        Explore Emotia
+                    </a>
+
+                </div>
+
+                <div class="stats">
+
+                    <div>
+                        <strong>08</strong>
+                        <span>Emotion Classes</span>
+                    </div>
+
+                    <i></i>
+
+                    <div>
+                        <strong>AI</strong>
+                        <span>Powered Analysis</span>
+                    </div>
+
+                    <i></i>
+
+                    <div>
+                        <strong class="cyan">Real</strong>
+                        <span>Voice Input</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- GIRL ILLUSTRATION -->
+            <div class="hero-art">
+
+                <div class="art-halo"></div>
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+
+                <div class="music-note note-a">♫</div>
+                <div class="music-note note-b">♪</div>
+
+                <div class="girl">
+
+                    <svg viewBox="0 0 520 600"
+                        role="img"
+                        aria-label="Illustration of a girl wearing headphones">
+
+                        <defs>
+
+                            <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+                                <stop stop-color="#160b35"/>
+                                <stop offset=".45" stop-color="#5420a4"/>
+                                <stop offset=".8" stop-color="#170d42"/>
+                                <stop offset="1" stop-color="#090820"/>
+                            </linearGradient>
+
+                            <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
+                                <stop stop-color="#ffd2c7"/>
+                                <stop offset="1" stop-color="#f18cae"/>
+                            </linearGradient>
+
+                            <linearGradient id="hood" x1="0" y1="0" x2="1" y2="1">
+                                <stop stop-color="#b83bff"/>
+                                <stop offset=".5" stop-color="#6824dc"/>
+                                <stop offset="1" stop-color="#25106c"/>
+                            </linearGradient>
+
+                            <linearGradient id="ear" x1="0" y1="0" x2="1" y2="1">
+                                <stop stop-color="#65eaff"/>
+                                <stop offset=".5" stop-color="#a34dff"/>
+                                <stop offset="1" stop-color="#ec64ff"/>
+                            </linearGradient>
+
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="7" result="b"/>
+                                <feMerge>
+                                    <feMergeNode in="b"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+
+                        </defs>
+
+                        <!-- Hair -->
+                        <path d="M120 570 Q65 465 88 330 Q44 180 145 78 Q235 -18 344 55 Q465 80 454 235 Q508 345 453 510 L420 600Z"
+                            fill="url(#hair)"
+                            stroke="#9d4dff"
+                            stroke-width="5"/>
+
+                        <path d="M115 390 Q55 310 112 183 Q147 65 255 48 Q390 24 431 159 Q383 91 337 110 Q285 138 250 198 Q210 255 190 370Z"
+                            fill="#21104d"/>
+
+                        <path d="M104 340 Q62 430 112 565 M420 250 Q480 385 420 555 M152 120 Q85 240 130 330 M365 88 Q448 165 420 290"
+                            fill="none"
+                            stroke="#8d43e8"
+                            stroke-width="10"
+                            opacity=".65"/>
+
+                        <!-- Hoodie -->
+                        <path d="M130 600 Q137 465 195 405 Q235 372 310 382 Q402 399 435 600Z"
+                            fill="url(#hood)"
+                            stroke="#a64cff"
+                            stroke-width="5"/>
+
+                        <path d="M184 435 Q225 389 283 400 Q338 402 374 447 L340 600 H177Z"
+                            fill="#8a32ee"
+                            opacity=".75"/>
+
+                        <!-- Neck -->
+                        <path d="M238 340 L235 414 Q275 450 320 411 L305 330Z"
+                            fill="url(#skin)"/>
+
+                        <!-- Face -->
+                        <path d="M173 170 Q180 85 278 86 Q375 90 378 190 L358 294 Q339 358 280 369 Q222 360 194 305 Q172 250 173 170Z"
+                            fill="url(#skin)"
+                            stroke="#ff9fc9"
+                            stroke-width="3"/>
+
+                        <!-- Hair fringe -->
+                        <path d="M164 204 Q148 90 255 58 Q361 35 399 155 Q374 123 347 123 Q323 174 277 180 Q227 193 198 236 Q187 204 164 204Z"
+                            fill="url(#hair)"/>
+
+                        <path d="M204 112 Q231 62 283 72 Q242 106 236 161 M277 76 Q337 69 365 125 Q323 111 300 160"
+                            fill="none"
+                            stroke="#9e53ed"
+                            stroke-width="8"
+                            opacity=".8"/>
+
+                        <!-- Eyes and smile -->
+                        <path d="M208 238 Q230 259 250 237 M302 237 Q325 255 343 230"
+                            fill="none"
+                            stroke="#421b4d"
+                            stroke-width="7"
+                            stroke-linecap="round"/>
+
+                        <path d="M266 287 Q284 303 305 285"
+                            fill="none"
+                            stroke="#b84b78"
+                            stroke-width="5"
+                            stroke-linecap="round"/>
+
+                        <ellipse cx="218" cy="277" rx="19" ry="9" fill="#ff85b3" opacity=".35"/>
+                        <ellipse cx="335" cy="272" rx="18" ry="8" fill="#ff85b3" opacity=".35"/>
+
+                        <!-- Hand -->
+                        <path d="M365 325 Q393 290 407 254 Q418 231 434 243 Q445 257 429 285 L399 360 Q384 386 359 369Z"
+                            fill="url(#skin)"
+                            stroke="#f28ab6"
+                            stroke-width="4"/>
+
+                        <!-- Headphone band -->
+                        <path d="M153 246 Q115 42 281 32 Q425 24 421 228"
+                            fill="none"
+                            stroke="#141039"
+                            stroke-width="31"
+                            stroke-linecap="round"/>
+
+                        <path d="M153 246 Q115 42 281 32 Q425 24 421 228"
+                            fill="none"
+                            stroke="url(#ear)"
+                            stroke-width="13"
+                            stroke-linecap="round"
+                            filter="url(#glow)"/>
+
+                        <!-- Headphone cups -->
+                        <rect x="132" y="204" width="57" height="123" rx="25"
+                            fill="#21115e" stroke="#7deaff" stroke-width="7" filter="url(#glow)"/>
+
+                        <rect x="141" y="217" width="39" height="97" rx="18"
+                            fill="url(#ear)"/>
+
+                        <rect x="393" y="194" width="62" height="132" rx="27"
+                            fill="#251064" stroke="#8beeff" stroke-width="7" filter="url(#glow)"/>
+
+                        <rect x="402" y="207" width="43" height="106" rx="19"
+                            fill="url(#ear)"/>
+
+                        <circle cx="423" cy="260" r="13" fill="#d6ffff" opacity=".8"/>
+
+                        <!-- Hair strands -->
+                        <path d="M157 320 Q126 420 164 525 M184 350 Q160 470 197 560 M385 340 Q420 450 390 548"
+                            fill="none"
+                            stroke="#35116f"
+                            stroke-width="17"
+                            stroke-linecap="round"/>
+
+                        <path d="M157 320 Q126 420 164 525 M385 340 Q420 450 390 548"
+                            fill="none"
+                            stroke="#a34df0"
+                            stroke-width="4"
+                            opacity=".8"/>
+
+                    </svg>
+
+                </div>
+
+                <div class="float-tag tag-voice">
+                    <span>♫</span> Voice detected
+                </div>
+
+                <div class="float-tag tag-emotion">
+                    <span>✦</span> Emotion intelligence
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <div class="section-kicker">
+                ✦ ✦ &nbsp; GET TO KNOW US
+            </div>
+
+            <h2>About <span class="gradient-text">Emotia</span></h2>
+
+            <p class="section-subtitle">
+                More than just words. Understand the emotions
+                that make every voice unique.
+            </p>
+
+            <div class="feature-grid" id="features">
+
+                <article class="feature-card">
+                    <div class="feature-icon">♩</div>
+                    <div>
+                        <h3>Voice Analysis</h3>
+                        <p>
+                            Analyse speech signals and identify
+                            emotional patterns in a voice recording.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon brain">♧</div>
+                    <div>
+                        <h3>Artificial Intelligence</h3>
+                        <p>
+                            Machine learning helps recognise
+                            different emotions from audio features.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon heart">♡</div>
+                    <div>
+                        <h3>Emotion Recognition</h3>
+                        <p>
+                            Explore different emotional expressions
+                            through speech.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="how-section" id="how-it-works">
+
+            <div class="section-kicker">
+                ✦ ✦ &nbsp; SIMPLE PROCESS
+            </div>
+
+            <h2>
+                How <span class="gradient-text">Emotia Works</span>
+            </h2>
+
+            <p class="how-subtitle">
+                Discover the emotion behind your voice in three simple steps.
+            </p>
+
+            <div class="how-grid">
+
+                <article class="how-card">
+                    <div class="step-number">01</div>
+                    <div class="how-icon">🎙️</div>
+                    <h3>Upload Your Voice</h3>
+                    <p>Select an audio recording from your device.</p>
+                </article>
+
+                <article class="how-card">
+                    <div class="step-number">02</div>
+                    <div class="how-icon">🧠</div>
+                    <h3>AI Analyses Audio</h3>
+                    <p>Our machine learning model analyses your voice features.</p>
+                </article>
+
+                <article class="how-card">
+                    <div class="step-number">03</div>
+                    <div class="how-icon">💜</div>
+                    <h3>Discover Emotion</h3>
+                    <p>See the emotion predicted from your voice recording.</p>
+                </article>
+
+            </div>
+
+            <a href="#detect" class="button button-primary">
+                Start Analysing ↗
+            </a>
+
+        </section>
+
+        <!-- DETECT EMOTION -->
+        <section class="detect-section" id="detect">
+
+            <div class="detect-intro">
+
+                <div class="section-kicker">
+                    ✦ ✦ &nbsp; EXPERIENCE THE MAGIC
+                </div>
+
+                <h2>
+                    Discover Your <span class="gradient-text">Emotion</span>
+                </h2>
+
+                <p>
+                    Upload your voice recording and let Emotia
+                    discover the emotion behind it.
+                </p>
+
+            </div>
+
+            <!-- MICROPHONE RECORDING -->
+            <div class="recording-box">
+
+                <h3>🎙️ Or Record Your Voice</h3>
+                <p>Record directly using your microphone</p>
+
+                <button id="recordBtn" class="record-button">
+                    🎙️ Start Recording
+                </button>
+
+                <div id="recordingStatus" hidden>
+                    <p id="recordingTimer">00:00</p>
+                    <p>🔴 Emotia is listening...</p>
+
+                    <div class="voice-wave">
+                        <span></span><span></span><span></span>
+                        <span></span><span></span><span></span>
+                        <span></span><span></span><span></span>
+                        <span></span><span></span>
+                    </div>
+                </div>
+
+                <button id="stopRecordBtn" class="stop-button" hidden>
+                    ⏹ Stop Recording
+                </button>
+
+                <audio id="recordedAudioPreview" controls hidden></audio>
+
+            </div>
+
+            <!-- AUDIO UPLOAD -->
+            <div class="upload-card">
+
+                <div class="upload-music">♫</div>
+
+                <h3>Upload Your Voice</h3>
+
+                <p>
+                    Choose an audio file to analyse your emotion.
+                </p>
+
+                <label class="choose-button" for="audioInput">
+                    ↑ &nbsp; Choose Audio File
+                </label>
+
+                <input
+                    id="audioInput"
+                    type="file"
+                    accept=".wav,.mp3,.ogg,.m4a,.webm,audio/*"
+                    hidden
+                >
+
+                <div class="file-types">
+                    MP3, WAV, OGG, M4A, WEBM audio files
+                </div>
+
+                <div class="file-name" id="fileName">
+                    No file selected
+                </div>
+
+                <audio id="audioPreview" controls hidden></audio>
+
+                <button
+                    class="analyse-button"
+                    id="analyseBtn"
+                    disabled
+                >
+                    Analyse My Voice
+                </button>
+
+                <p class="loading" id="loading" hidden>
+                    Analysing your voice…
+                </p>
+
+                <!-- EMOTION RESULT -->
+                <div class="result" id="result" hidden>
+
+                    <div class="result-label">
+                        DETECTED EMOTION
+                    </div>
+
+                    <div class="result-emotion" id="emotionResult">
+                        <span id="emotionIcon">✨</span>
+                        <span id="emotionName">—</span>
+                    </div>
+
+                    <p id="emotionDescription"></p>
+
+                    <!-- RELATIVE SVM SCORE -->
+                    <div class="confidence-section">
+
+                        <div class="confidence-heading">
+                            <span>AI PREDICTION SCORE</span>
+                            <strong id="confidenceValue">0%</strong>
+                        </div>
+
+                        <div class="confidence-bar">
+                            <div id="confidenceFill"></div>
+                        </div>
+
+                        <small>
+                            Relative SVM score · Not a calibrated probability
+                        </small>
+
+                    </div>
+
+                    <!-- ANALYSE AGAIN -->
+                    <button
+                        class="analyse-again-button"
+                        id="analyseAgainBtn"
+                    >
+                        ↻ Analyse Another Voice
+                    </button>
+
+                    <!-- DOWNLOAD REPORT -->
+                    <button
+                        type="button"
+                        id="downloadReportBtn"
+                        class="download-report-btn"
+                    >
+                        📄 Download Analysis Report
+                    </button>
+
+                </div>
+
+                <p class="error" id="errorMessage" role="alert"></p>
+
+            </div>
+
+            <!-- EIGHT EMOTIONS -->
+            <div class="emotions-card">
+
+                <h3>Eight Human Emotions</h3>
+
+                <p>
+                    Emotia is designed to recognise.
+                </p>
+
+                <div class="emotion-grid">
+
+                    <div class="emotion-item"><span>😐</span>Neutral</div>
+                    <div class="emotion-item"><span>😌</span>Calm</div>
+                    <div class="emotion-item"><span>😊</span>Happy</div>
+                    <div class="emotion-item"><span>😢</span>Sad</div>
+                    <div class="emotion-item"><span>😠</span>Angry</div>
+                    <div class="emotion-item"><span>😨</span>Fearful</div>
+                    <div class="emotion-item"><span>🤢</span>Disgust</div>
+                    <div class="emotion-item"><span>😲</span>Surprised</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <a class="brand" href="#home">
+            <span class="brand-wave">∿</span>
+            <span>EMOTIA<span class="brand-dot">.</span></span>
+        </a>
+
+        <p>
+            Every voice has a feeling. Every feeling has a story.
+        </p>
+
+        <small>
+            © 2026 Emotia | Speech Emotion Recognition
+        </small>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+

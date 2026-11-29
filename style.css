@@ -1,0 +1,1297 @@
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#05051b;--purple:#a23cff;--pink:#e44dff;--cyan:#21d9ff;--white:#f7f2ff}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",sans-serif;color:var(--white);background:#05051b;overflow-x:hidden;min-height:100vh}
+body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 12% 10%,#40107870,transparent 35%),radial-gradient(ellipse at 88% 35%,#122d8a66,transparent 36%),radial-gradient(ellipse at 55% 90%,#390b6b55,transparent 40%),linear-gradient(130deg,#07051f,#090629 52%,#05051b)}
+body:after{content:"";position:fixed;inset:0;z-index:-2;opacity:.45;pointer-events:none;background-image:radial-gradient(2px 2px at 10% 20%,#fff,transparent),radial-gradient(1px 1px at 30% 75%,#b88bff,transparent),radial-gradient(2px 2px at 68% 15%,#fff,transparent),radial-gradient(1px 1px at 83% 68%,#7cecff,transparent),radial-gradient(2px 2px at 94% 35%,#fff,transparent);background-size:240px 220px}
+.starfield{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(1px 1px at 15% 35%,#fff9,transparent),radial-gradient(1px 1px at 55% 62%,#d9b5ff,transparent),radial-gradient(2px 2px at 80% 25%,#fff,transparent);background-size:330px 270px;animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{to{opacity:.35;transform:translateY(-4px)}}
+.ambient{position:fixed;width:340px;height:340px;border-radius:50%;filter:blur(100px);opacity:.22;pointer-events:none;z-index:-1}.ambient-one{background:#a000ff;top:15%;left:-180px}.ambient-two{background:#005dff;right:-180px;top:50%}
+.navbar{height:74px;max-width:1240px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:10}
+.brand{display:flex;align-items:center;gap:13px;color:#fff;text-decoration:none;font:700 24px "Space Grotesk",sans-serif;letter-spacing:-.8px}.brand-wave{font-size:43px;line-height:0;color:#a735ff;text-shadow:0 0 18px #a735ff;transform:rotate(-8deg)}.brand-dot{color:#c05cff}
+.nav-links{display:flex;gap:48px;margin-left:90px}.nav-links a{color:#f0eaff;text-decoration:none;font-size:14px;font-weight:600;transition:.25s}.nav-links a:hover{color:#db77ff}
+.ai-pill{border:1px solid #873aff;border-radius:30px;padding:10px 20px;color:#70eaff;font-size:12px;font-weight:700;box-shadow:0 0 18px #8435ff45,inset 0 0 14px #8435ff22}.ai-pill span{display:inline-block;width:8px;height:8px;background:#40eaff;border-radius:50%;margin-right:8px;box-shadow:0 0 10px #40eaff}
+.hero{max-width:1240px;min-height:400px;margin:0 auto;position:relative;display:flex;align-items:center;padding:12px 28px 24px;overflow:hidden}
+.hero-copy{width:54%;position:relative;z-index:3;padding:12px 0 0 8px}
+.eyebrow,.section-kicker{font-size:12px;font-weight:800;letter-spacing:.8px;color:#d8b6ff}.eyebrow span{color:#c45aff;font-size:17px;margin-right:9px}
+h1{font:700 clamp(43px,5vw,68px)/.94 "Space Grotesk",sans-serif;letter-spacing:-2.8px;margin:18px 0 14px;color:#f8f4ff}
+h1>span:first-child{color:#e9dfff}.gradient-text{background:linear-gradient(95deg,#a94bff 5%,#f16be8 53%,#4acfff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.blue-dot{color:#22caff}
+.hero-copy>p{font-size:16px;line-height:1.4;color:#e4dcf6}
+.hero-actions{display:flex;gap:14px;margin-top:20px}.button{height:42px;padding:0 23px;border-radius:15px;display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-size:14px;font-weight:700;transition:.25s}.button:hover{transform:translateY(-3px);filter:brightness(1.15)}.button-primary{background:linear-gradient(100deg,#a32cff,#6e39ed);box-shadow:0 0 24px #8b31ff77}.button-outline{border:1px solid #b34dff;background:#120c39aa;box-shadow:inset 0 0 12px #8d32ff22}
+.stats{display:flex;align-items:center;gap:27px;margin-top:21px}.stats div{display:flex;flex-direction:column;gap:1px}.stats strong{font:700 26px "Space Grotesk";color:#c05bff}.stats strong.cyan{color:#37dfff}.stats span{font-size:13px;color:#ded4f3}.stats i{height:42px;width:1px;background:#c7b3e8aa}
+.hero-art{position:absolute;right:0;top:0;width:54%;height:100%;z-index:1}.art-halo{position:absolute;width:440px;height:440px;right:95px;top:-25px;border-radius:50%;background:radial-gradient(circle,#7625e855,transparent 68%);filter:blur(12px)}
+.girl{position:absolute;right:60px;bottom:-90px;width:min(480px,90%);height:530px;filter:drop-shadow(0 0 24px #8e38ff77)}.girl svg{height:100%;width:100%;overflow:visible}
+.orbit{position:absolute;border:1px solid #7c40ff66;border-radius:50%;transform:rotate(-20deg);filter:drop-shadow(0 0 8px #a52dff)}.orbit-a{width:510px;height:150px;right:5px;top:185px}.orbit-b{width:420px;height:115px;right:55px;top:220px;border-color:#1cbaff77}
+.music-note{position:absolute;color:#8c4dff;font-size:38px;text-shadow:0 0 15px #b34dff;z-index:3}.note-a{top:85px;left:12%}.note-b{top:130px;right:4%;color:#30cfff}
+.float-tag{position:absolute;z-index:4;padding:12px 19px;border:1px solid #a44bff;border-radius:28px;background:#160b43dd;box-shadow:0 0 20px #9d35ff66;font-size:14px;font-weight:700;white-space:nowrap}.float-tag span{font-size:18px;margin-right:8px;color:#d7a1ff}.tag-voice{right:2%;top:20%}.tag-emotion{right:1%;bottom:15%}
+.hero-wave{position:absolute;left:40%;right:-5%;height:125px;top:42%;opacity:.9;pointer-events:none;background:linear-gradient(90deg,transparent,#b42dff,#20dfff,#b42dff,transparent);mask-image:repeating-linear-gradient(90deg,#000 0 2px,transparent 2px 5px);filter:drop-shadow(0 0 12px #8c3cff);clip-path:polygon(0 48%,4% 44%,7% 55%,10% 25%,13% 78%,16% 10%,19% 92%,22% 35%,26% 60%,30% 44%,34% 50%,38% 47%,42% 52%,46% 44%,50% 55%,54% 40%,58% 60%,62% 15%,66% 88%,70% 32%,74% 55%,78% 43%,82% 50%,86% 47%,90% 53%,94% 30%,97% 65%,100% 48%,100% 55%,0 55%)}
+.wave-front{top:57%;height:2px;opacity:.5;filter:blur(1px)}
+.about-section{max-width:1240px;margin:0 auto;padding:16px 28px 12px;text-align:center;position:relative}
+.about-section:before{content:"";position:absolute;left:-100px;top:30px;width:340px;height:260px;border-radius:50%;background:#9a13ff33;filter:blur(90px);pointer-events:none}
+.section-kicker{font-size:11px;position:relative;z-index:1}.about-section h2{font:700 39px "Space Grotesk";margin:5px 0 1px;position:relative}.section-subtitle{font-size:14px;line-height:1.25;color:#e1d9f2;position:relative}
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:10px auto 0;max-width:1050px;position:relative}
+.feature-card{min-height:82px;display:flex;align-items:center;text-align:left;gap:22px;padding:14px 22px;border:1px solid #8f5dff;border-radius:13px;background:linear-gradient(110deg,#37116b99,#141b5a99);box-shadow:inset 0 0 20px #a64cff1c,0 0 18px #702bff22;backdrop-filter:blur(12px)}
+.feature-icon{font-size:43px;line-height:1;color:#d4a0ff;text-shadow:0 0 14px #c05bff;min-width:42px;text-align:center}.feature-icon.brain{color:#bd9bff}.feature-icon.heart{font-size:52px;color:#f48bff}
+.feature-card h3{font-size:14px;margin-bottom:5px}.feature-card p{font-size:12px;line-height:1.35;color:#ded6f0}
+.detect-section{max-width:1240px;margin:0 auto;padding:12px 28px 14px;display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:25px;align-items:center;position:relative}
+.detect-intro{padding-left:0}.detect-intro h2{font:700 30px "Space Grotesk";margin:8px 0 4px}.detect-intro p{font-size:14px;line-height:1.4;color:#e2d9f2}
+.upload-card,.emotions-card{min-height:160px;border:1px solid #8f4cff;border-radius:15px;background:linear-gradient(130deg,#1c1050dd,#10194bdd);box-shadow:inset 0 0 20px #a044ff18,0 0 22px #5e25c933;text-align:center;padding:10px 16px;backdrop-filter:blur(12px)}
+.upload-music{width:44px;height:44px;border:1px solid #a34dff;border-radius:50%;margin:0 auto 2px;color:#e6c1ff;font-size:27px;line-height:42px;box-shadow:0 0 15px #a64cff88}
+.upload-card h3,.emotions-card h3{font:700 15px "Space Grotesk";margin:2px 0}.upload-card>p,.emotions-card>p{font-size:11px;color:#ded5ef;margin-bottom:7px}
+.choose-button{display:inline-block;background:linear-gradient(100deg,#a92cff,#7245ef);border-radius:20px;padding:8px 22px;font-size:12px;font-weight:700;cursor:pointer;box-shadow:0 0 15px #8c39ff66}.choose-button:hover{filter:brightness(1.15)}
+.file-types{font-size:10px;color:#d5c8e9;margin-top:5px}.file-name{font-size:10px;color:#7feaff;margin-top:3px;min-height:12px}
+#audioPreview{width:100%;height:28px;margin-top:5px}.analyse-button{margin-top:7px;background:#25115b;color:#fff;border:1px solid #ad5cff;border-radius:18px;padding:7px 17px;font-weight:700;font-size:11px;cursor:pointer}.analyse-button:disabled{opacity:.4;cursor:not-allowed}
+.loading{font-size:11px;color:#76eaff;margin-top:5px}.result{margin:8px auto 0;padding:8px;border-radius:10px;background:#0b0c32;border:1px solid #4d7dff}.result-label{font-size:9px;letter-spacing:1px;color:#a99bff}.result-emotion{font:700 20px "Space Grotesk";color:#66e9ff}.result p{font-size:11px;color:#e6def4}.error{font-size:11px;color:#ff8eae;margin-top:6px}
+.emotions-card{padding:10px 16px}.emotion-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:5px}.emotion-item{border:1px solid #6231a6;border-radius:8px;background:#170e3eaa;padding:3px 2px;font-size:10px;font-weight:600;display:flex;align-items:center;flex-direction:column;gap:0}.emotion-item span{font-size:19px;line-height:22px}
+.footer{max-width:1240px;margin:0 auto;border-top:1px solid #7939d566;min-height:50px;padding:5px 28px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,#0a0629aa,#11103aaa,#0a0629aa)}.footer .brand{font-size:20px;gap:8px}.footer .brand-wave{font-size:34px}.footer p{font-size:11px;color:#c9b5e8}.footer small{font-size:10px;color:#c9b5e8}
+@media(max-width:900px){.hero{min-height:470px}.hero-copy{width:58%}.hero-art{width:52%;opacity:.8}.girl{right:0;width:100%;bottom:-40px}.float-tag{font-size:11px;padding:9px 12px}.feature-grid{gap:10px}.feature-card{padding:12px;gap:10px}.feature-card p br{display:none}.detect-section{grid-template-columns:1fr 1fr}.detect-intro{grid-column:1/-1;text-align:center}.footer{gap:12px}}
+@media(max-width:640px){.navbar{height:65px;padding:0 17px}.brand{font-size:19px}.brand-wave{font-size:34px}.nav-links{gap:14px;margin:0}.nav-links a{font-size:11px}.ai-pill{display:none}.hero{min-height:650px;padding:25px 20px;align-items:flex-start}.hero-copy{width:100%;padding:0}.hero-copy>p{font-size:14px}.desktop-only{display:none}h1{font-size:49px}.hero-art{top:265px;right:0;width:100%;height:380px;opacity:.95}.girl{height:380px;width:340px;right:calc(50% - 170px);bottom:-35px}.art-halo{right:calc(50% - 190px);width:380px;height:380px}.tag-voice{right:4%;top:10%}.tag-emotion{right:2%;bottom:5%}.music-note.note-a{left:5%;top:35px}.music-note.note-b{right:5%;top:80px}.hero-wave{left:0;top:72%;right:0}.stats{gap:13px;margin-top:18px}.stats strong{font-size:21px}.stats span{font-size:10px}.stats i{height:35px}.about-section{padding:25px 18px 15px}.about-section h2{font-size:32px}.feature-grid{grid-template-columns:1fr;gap:10px}.feature-card{min-height:75px}.detect-section{padding:18px;grid-template-columns:1fr;gap:13px}.detect-intro{grid-column:auto}.detect-intro h2{font-size:27px}.upload-card,.emotions-card{min-height:160px}.footer{padding:12px 18px;flex-wrap:wrap;justify-content:center;text-align:center}.footer p{order:3;width:100%}.footer small{font-size:9px}}
+
+/* ==========================================
+   EMOTIA – EXTENDED WEBSITE LAYOUT
+   Keeps the original neon purple/blue design
+========================================== */
+
+/* HERO SECTION */
+.hero {
+    min-height: 560px;
+    padding-top: 35px;
+    padding-bottom: 45px;
+}
+
+.hero-copy {
+    padding-top: 25px;
+}
+
+.hero-art {
+    height: 100%;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+}
+
+.about-section h2 {
+    font-size: 43px;
+    margin-top: 12px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.feature-grid {
+    margin-top: 38px;
+    gap: 26px;
+}
+
+.feature-card {
+    min-height: 135px;
+    padding: 22px;
+    border-radius: 16px;
+}
+
+.feature-card h3 {
+    font-size: 16px;
+    margin-bottom: 9px;
+}
+
+.feature-card p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* EMOTION DETECTION SECTION */
+.detect-section {
+    padding-top: 75px;
+    padding-bottom: 85px;
+    gap: 28px;
+}
+
+.detect-intro h2 {
+    font-size: 34px;
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+
+.detect-intro p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* AUDIO UPLOAD CARD */
+.upload-card {
+    min-height: 280px;
+    padding: 25px 20px;
+    border-radius: 18px;
+}
+
+.upload-music {
+    width: 55px;
+    height: 55px;
+    line-height: 53px;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.upload-card h3 {
+    font-size: 18px;
+    margin-bottom: 9px;
+}
+
+.upload-card > p {
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.choose-button {
+    padding: 11px 27px;
+    font-size: 13px;
+}
+
+.file-types {
+    margin-top: 10px;
+    font-size: 11px;
+}
+
+/* EIGHT EMOTIONS CARD */
+.emotions-card {
+    min-height: 280px;
+    padding: 25px 20px;
+    border-radius: 18px;
+}
+
+.emotions-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.emotions-card > p {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.emotion-grid {
+    gap: 9px;
+    margin-top: 12px;
+}
+
+.emotion-item {
+    padding: 10px 5px;
+    min-height: 65px;
+    font-size: 12px;
+    border-radius: 10px;
+}
+
+.emotion-item span {
+    font-size: 25px;
+    line-height: 32px;
+}
+
+/* FOOTER */
+.footer {
+    min-height: 75px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .hero {
+        min-height: 500px;
+    }
+
+    .about-section {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .feature-card {
+        min-height: 125px;
+    }
+
+    .detect-section {
+        padding-top: 55px;
+        padding-bottom: 60px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+    .hero {
+        min-height: 650px;
+        padding-top: 25px;
+        padding-bottom: 35px;
+    }
+
+    .about-section {
+        padding: 48px 18px;
+    }
+
+    .about-section h2 {
+        font-size: 34px;
+    }
+
+    .feature-grid {
+        gap: 16px;
+        margin-top: 25px;
+    }
+
+    .feature-card {
+        min-height: 105px;
+        padding: 18px;
+    }
+
+    .detect-section {
+        padding: 50px 18px;
+        gap: 20px;
+    }
+
+    .detect-intro h2 {
+        font-size: 29px;
+    }
+
+    .upload-card,
+    .emotions-card {
+        min-height: 230px;
+        padding: 22px 16px;
+    }
+
+    .footer {
+        min-height: 90px;
+        padding: 18px;
+    }
+}
+
+/* ==================================
+   PREMIUM NAVIGATION
+================================== */
+
+.navbar {
+    max-width: 1450px;
+    min-height: 90px;
+    padding: 0 45px;
+}
+
+.nav-links {
+    gap: 27px;
+    margin-left: 20px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #d76bff;
+    text-shadow: 0 0 12px #bd4dff;
+}
+
+.nav-cta {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(100deg, #a52cff, #6844ed);
+    padding: 12px 23px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 0 20px #963dff66;
+    white-space: nowrap;
+}
+
+/* WIDER WEBSITE */
+
+.hero,
+.about-section,
+.detect-section,
+.footer {
+    max-width: 1450px;
+}
+
+/* NEW HOW IT WORKS SECTION */
+
+.how-section {
+    max-width: 1450px;
+    margin: auto;
+    padding: 85px 35px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.how-section h2 {
+    font: 700 42px "Space Grotesk";
+    margin: 15px 0;
+}
+
+.how-subtitle {
+    color: #d9ccec;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.how-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-bottom: 35px;
+}
+
+.how-card {
+    position: relative;
+    min-height: 245px;
+    padding: 35px 25px;
+    border: 1px solid #874bff;
+    border-radius: 20px;
+    background: linear-gradient(
+        140deg,
+        #32106cbb,
+        #11194fbb
+    );
+    box-shadow:
+        0 0 25px #873dff22,
+        inset 0 0 25px #a34dff12;
+    transition: 0.35s;
+}
+
+.how-card:hover {
+    transform: translateY(-9px);
+    border-color: #e06aff;
+    box-shadow: 0 0 30px #a23cff55;
+}
+
+.step-number {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    color: #c78aff;
+    font: 700 22px "Space Grotesk";
+    opacity: 0.7;
+}
+
+.how-icon {
+    font-size: 45px;
+    margin: 15px 0;
+    filter: drop-shadow(0 0 12px #b64dff);
+}
+
+.how-card h3 {
+    font: 700 19px "Space Grotesk";
+    margin-bottom: 12px;
+}
+
+.how-card p {
+    color: #d8cce9;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* MORE SPACIOUS DESKTOP LAYOUT */
+
+@media (min-width: 1100px) {
+    .hero {
+        min-height: 650px;
+    }
+
+    .about-section {
+        padding-top: 90px;
+        padding-bottom: 85px;
+    }
+
+    .detect-section {
+        padding-top: 90px;
+        padding-bottom: 100px;
+    }
+}
+
+/* RESPONSIVE NAVIGATION */
+
+@media (max-width: 1000px) {
+    .navbar {
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        margin: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+}
+
+@media (max-width: 640px) {
+    .how-section {
+        padding: 55px 18px;
+    }
+
+    .how-section h2 {
+        font-size: 32px;
+    }
+
+    .how-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .how-card {
+        min-height: 200px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .nav-cta {
+        padding: 9px 14px;
+        font-size: 11px;
+    }
+}
+
+/* EMOTIA CONFIDENCE DISPLAY */
+
+.confidence-section {
+    margin-top: 25px;
+    padding: 20px;
+    border: 1px solid rgba(174, 105, 255, 0.35);
+    border-radius: 16px;
+    background: rgba(117, 62, 205, 0.12);
+    text-align: left;
+}
+
+.confidence-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.confidence-heading span {
+    color: #d9c8f5;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+.confidence-heading strong {
+    color: #dc91ff;
+    font-size: 23px;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+.confidence-bar {
+    width: 100%;
+    height: 10px;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #292044;
+}
+
+#confidenceFill {
+    width: 0%;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #873cff, #d65cff, #65eaff);
+    box-shadow: 0 0 15px #b34dff;
+    transition: width 0.8s ease;
+}
+
+.confidence-section small {
+    display: block;
+    margin-top: 12px;
+    color: #b9a9ce;
+    font-size: 11px;
+    line-height: 1.5;
+}
+/* EMOTION ICON AND NAME */
+
+.result-emotion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: color 0.4s ease, text-shadow 0.4s ease;
+}
+
+#emotionIcon {
+    font-size: 34px;
+    animation: emotionPop 0.6s ease;
+}
+
+#emotionName {
+    font-family: "Space Grotesk", sans-serif;
+}
+
+@keyframes emotionPop {
+    0% {
+        transform: scale(0.4) rotate(-20deg);
+        opacity: 0;
+    }
+
+    70% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+/* ANALYSE AGAIN BUTTON */
+
+.analyse-again-button {
+    display: block;
+    margin: 22px auto 0;
+    padding: 13px 25px;
+    border: 1px solid rgba(190, 120, 255, 0.6);
+    border-radius: 30px;
+    background: rgba(130, 65, 220, 0.15);
+    color: #e4caff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.analyse-again-button:hover {
+    background: linear-gradient(90deg, #853cff, #d34fff);
+    color: white;
+    box-shadow: 0 0 22px rgba(180, 75, 255, 0.4);
+    transform: translateY(-3px);
+}
+/* ================================
+   EMOTIA - MICROPHONE RECORDING
+================================ */
+
+.recording-box {
+    margin: 25px auto;
+    padding: 25px;
+    max-width: 550px;
+    text-align: center;
+    border: 1px solid rgba(174, 105, 255, 0.35);
+    border-radius: 20px;
+    background: rgba(117, 62, 205, 0.10);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(140, 70, 255, 0.08);
+}
+
+.recording-box h3 {
+    color: #e4caff;
+    font-family: "Space Grotesk", sans-serif;
+    margin-bottom: 10px;
+}
+
+.recording-box p {
+    color: #b9a9ce;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+}
+
+.record-button,
+.stop-button {
+    padding: 14px 28px;
+    margin: 15px 8px;
+    border-radius: 30px;
+    border: 1px solid rgba(190, 120, 255, 0.6);
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.record-button {
+    background: linear-gradient(135deg, #853cff, #d34fff);
+    box-shadow: 0 0 18px rgba(180, 75, 255, 0.25);
+}
+
+.record-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(180, 75, 255, 0.5);
+}
+
+.stop-button {
+    background: linear-gradient(135deg, #ff466e, #ff784f);
+    box-shadow: 0 0 18px rgba(255, 80, 100, 0.2);
+}
+
+.stop-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255, 80, 100, 0.4);
+}
+
+#recordingStatus {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 16px;
+    background: rgba(255, 65, 100, 0.08);
+    border: 1px solid rgba(255, 90, 120, 0.25);
+}
+
+#recordingTimer {
+    font-size: 30px;
+    font-weight: 700;
+    font-family: "Space Grotesk", sans-serif;
+    color: #ff8aaf;
+    text-shadow: 0 0 15px rgba(255, 80, 130, 0.5);
+}
+
+#recordingStatus p:last-child {
+    color: #ff8aaf;
+    animation: recordingPulse 1.2s infinite;
+}
+
+#recordedAudioPreview {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 30px;
+    accent-color: #b34dff;
+}
+
+#recordedAudioPreview[hidden] {
+    display: none;
+}
+
+@keyframes recordingPulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.45;
+    }
+}
+/* EMOTIA LIVE VOICE WAVE */
+
+.voice-wave {
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin: 20px auto;
+}
+
+.voice-wave span {
+    width: 5px;
+    height: 15px;
+    border-radius: 10px;
+    background: linear-gradient(
+        to top,
+        #873cff,
+        #d65cff,
+        #65eaff
+    );
+    box-shadow: 0 0 12px #b34dff;
+    animation: soundWave 0.8s ease-in-out infinite alternate;
+}
+
+.voice-wave span:nth-child(2n) {
+    animation-delay: 0.2s;
+}
+
+.voice-wave span:nth-child(3n) {
+    animation-delay: 0.4s;
+}
+
+@keyframes soundWave {
+    from {
+        height: 10px;
+    }
+    to {
+        height: 55px;
+    }
+}
+.voice-wave span {
+    transition: height 0.08s ease;
+}
+/* EMOTION RESULT THEMES */
+
+#result {
+    transition: all 0.4s ease;
+}
+
+#result.happy {
+    border-color: #ffd166;
+    box-shadow: 0 0 30px rgba(255, 209, 102, 0.25);
+}
+
+#result.sad {
+    border-color: #65baff;
+    box-shadow: 0 0 30px rgba(101, 186, 255, 0.25);
+}
+
+#result.angry {
+    border-color: #ff5b70;
+    box-shadow: 0 0 30px rgba(255, 91, 112, 0.25);
+}
+
+#result.calm,
+#result.neutral {
+    border-color: #65e6c4;
+    box-shadow: 0 0 30px rgba(101, 230, 196, 0.25);
+}
+
+#result.fearful {
+    border-color: #b58aff;
+    box-shadow: 0 0 30px rgba(181, 138, 255, 0.25);
+}
+
+#result.disgust {
+    border-color: #a5d66d;
+    box-shadow: 0 0 30px rgba(165, 214, 109, 0.25);
+}
+
+#result.surprised {
+    border-color: #ff9cdb;
+    box-shadow: 0 0 30px rgba(255, 156, 219, 0.25);
+}
+/* Make waveform respond to your voice */
+.voice-wave span {
+    animation: none;
+    transition: height 0.08s ease;
+}
+.download-report-btn {
+    margin: 15px auto;
+    padding: 13px 25px;
+    border: 1px solid rgba(180, 110, 255, 0.6);
+    border-radius: 30px;
+    background: linear-gradient(135deg, #7138db, #bd4dff);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.download-report-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 22px rgba(180, 80, 255, 0.45);
+}
+
+
+/* ==========================================
+   EMOTIA - HORIZONTAL ANALYSIS HISTORY
+========================================== */
+
+.analysis-history-panel {
+    width: min(1100px, 94%);
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 25px;
+    border: 1px solid rgba(174, 105, 255, 0.35);
+    border-radius: 22px;
+    background: rgba(117, 62, 205, 0.10);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 25px rgba(140, 70, 255, 0.08);
+}
+
+.history-heading {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.history-eyebrow {
+    color: #c17aff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.history-heading h2 {
+    color: #f0dcff;
+    font-family: "Space Grotesk", sans-serif;
+    margin: 6px 0;
+}
+
+.history-subtitle {
+    color: #b9a9ce;
+    font-size: 13px;
+}
+
+.clear-history-btn {
+    padding: 11px 20px;
+    border: 1px solid rgba(255, 100, 130, 0.5);
+    border-radius: 25px;
+    background: rgba(255, 70, 110, 0.12);
+    color: #ff9aaf;
+    font-weight: 700;
+    cursor: pointer;
+}
+.analysis-history-list {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+    align-items: stretch !important;
+}
+
+.history-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 20px;
+    min-width: 0;
+    border: 1px solid rgba(180, 130, 255, 0.25);
+    border-radius: 15px;
+    background: rgba(20, 12, 40, 0.55);
+}
+
+.history-item h3 {
+    color: #ead6ff;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.history-item p {
+    color: #b9a9ce;
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 8px;
+}
+
+.history-item time {
+    color: #9384aa;
+    font-size: 11px;
+}
+
+.history-score {
+    color: #c991ff;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.history-empty {
+    grid-column: 1 / -1;
+    padding: 25px 10px;
+    color: #b9a9ce;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media (max-width: 850px) {
+    .analysis-history-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .analysis-history-panel {
+        padding: 18px;
+    }
+
+    .history-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .analysis-history-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================
+   EMOTIA - EMOTION INSIGHTS DASHBOARD
+========================================== */
+
+.emotion-dashboard {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 30px;
+    border: 1px solid rgba(174, 105, 255, 0.4);
+    border-radius: 22px;
+    background: linear-gradient(
+        135deg,
+        rgba(43, 19, 85, 0.65),
+        rgba(13, 25, 75, 0.7)
+    );
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 28px rgba(140, 70, 255, 0.12);
+}
+
+.dashboard-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.dashboard-eyebrow {
+    color: #c17aff;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.dashboard-heading h2 {
+    color: #f5eaff;
+    font: 700 30px "Space Grotesk", sans-serif;
+    margin: 8px 0;
+}
+
+.dashboard-heading h2 span {
+    background: linear-gradient(90deg, #b34dff, #65eaff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.dashboard-heading > p:last-child {
+    color: #b9a9ce;
+    font-size: 13px;
+}
+
+.dashboard-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.dashboard-stat {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 22px;
+    border: 1px solid rgba(174, 105, 255, 0.35);
+    border-radius: 16px;
+    background: rgba(14, 10, 45, 0.65);
+}
+
+.dashboard-stat-icon {
+    font-size: 32px;
+}
+
+.dashboard-stat p {
+    color: #b9a9ce;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.dashboard-stat h3 {
+    color: #e8caff;
+    font: 700 23px "Space Grotesk", sans-serif;
+}
+
+.distribution-card {
+    padding: 24px;
+    border: 1px solid rgba(174, 105, 255, 0.3);
+    border-radius: 17px;
+    background: rgba(9, 9, 35, 0.6);
+}
+
+.distribution-card h3 {
+    color: #f0dcff;
+    font: 700 19px "Space Grotesk", sans-serif;
+}
+
+.distribution-subtitle {
+    color: #a99abf;
+    font-size: 12px;
+    margin: 7px 0 22px;
+}
+
+.distribution-row {
+    margin-bottom: 17px;
+}
+
+.distribution-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+    color: #e8dcf7;
+    font-size: 13px;
+}
+
+.distribution-label strong {
+    color: #cba2ff;
+    font-size: 12px;
+}
+
+.distribution-track {
+    height: 9px;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #292044;
+}
+
+.distribution-fill {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.6s ease;
+    box-shadow: 0 0 12px currentColor;
+}
+
+.dashboard-empty {
+    padding: 25px 10px;
+    color: #b9a9ce;
+    text-align: center;
+    font-size: 13px;
+}
+
+.dashboard-note {
+    color: #9384aa;
+    text-align: center;
+    font-size: 11px;
+    margin-top: 18px;
+}
+
+@media (max-width: 640px) {
+    .emotion-dashboard {
+        margin: 25px 12px;
+        padding: 20px 15px;
+    }
+
+    .dashboard-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-stat {
+        padding: 17px;
+    }
+
+    .dashboard-heading h2 {
+        font-size: 25px;
+    }
+
+    .distribution-card {
+        padding: 17px 12px;
+    }
+
+    .distribution-label {
+        font-size: 11px;
+    }
+}
+
+/* ==========================================
+   EMOTIA - COMPACT HORIZONTAL HISTORY
+========================================== */
+
+.analysis-history-panel {
+    max-width: 1100px !important;
+    margin: 30px auto !important;
+    padding: 22px !important;
+}
+
+.history-heading {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-wrap: wrap !important;
+    gap: 15px !important;
+}
+
+.analysis-history-list {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) !important;
+    gap: 15px !important;
+    margin-top: 22px !important;
+}
+
+.history-item {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    padding: 18px !important;
+    min-width: 0 !important;
+    border-radius: 16px !important;
+    border: 1px solid rgba(174, 105, 255, 0.25) !important;
+    background: rgba(15, 12, 40, 0.7) !important;
+    transition: transform 0.25s ease, border 0.25s ease !important;
+}
+
+.history-item:hover {
+    transform: translateY(-4px) !important;
+    border-color: rgba(190, 120, 255, 0.65) !important;
+}
+
+.history-item-main h3 {
+    margin-bottom: 8px !important;
+    font-size: 16px !important;
+}
+
+.history-item-main p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+}
+
+.history-item-main time {
+    display: block !important;
+    margin-top: 10px !important;
+    font-size: 11px !important;
+    color: #a99abf !important;
+}
+
+.history-score {
+    align-self: flex-start !important;
+    padding: 7px 12px !important;
+    border-radius: 20px !important;
+    background: rgba(155, 90, 255, 0.12) !important;
+    font-size: 11px !important;
+}
+
+.history-empty {
+    grid-column: 1 / -1 !important;
+    text-align: center !important;
+    padding: 20px !important;
+}
+
+@media (max-width: 600px) {
+
+    .analysis-history-panel {
+        padding: 16px !important;
+    }
+
+    .history-heading {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+
+    .analysis-history-list {
+        grid-template-columns: 1fr !important;
+    }
+}
+@media (max-width: 700px) {
+    .analysis-history-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .analysis-history-list {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* ==========================================
+   EMOTIA - DETECT EMOTION LAYOUT REFINEMENT
+========================================== */
+
+.detect-section {
+    padding: 90px 7%;
+}
+
+.detect-section .detect-intro {
+    max-width: 760px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+/* Main detector layout */
+.detect-section .detector-layout,
+.detect-section .detect-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* Upload and recording cards */
+.detect-section .recording-box,
+.detect-section .upload-card,
+.detect-section .emotions-card {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid rgba(160, 120, 255, 0.22);
+    border-radius: 22px;
+    background: rgba(20, 19, 48, 0.72);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* Keep controls within their cards */
+.detect-section input,
+.detect-section button,
+.detect-section audio {
+    max-width: 100%;
+}
+
+.detect-section audio {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* Recording and upload buttons */
+.detect-section .record-button,
+.detect-section .stop-button,
+.detect-section #analyseBtn {
+    min-height: 48px;
+    border-radius: 12px;
+}
+
+/* Give the Analyse button clear importance */
+.detect-section #analyseBtn {
+    display: block;
+    width: 100%;
+    margin-top: 22px;
+}
+
+/* Emotion cards */
+.detect-section .emotions-card {
+    grid-column: 1 / -1;
+}
+
+.detect-section .emotion-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* Responsive layout */
+@media (max-width: 850px) {
+    .detect-section .detector-layout,
+    .detect-section .detect-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detect-section .emotions-card {
+        grid-column: auto;
+    }
+
+    .detect-section .emotion-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 520px) {
+    .detect-section {
+        padding: 65px 5%;
+    }
+
+    .detect-section .recording-box,
+    .detect-section .upload-card,
+    .detect-section .emotions-card {
+        padding: 21px;
+    }
+
+    .detect-section .emotion-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+}
