@@ -7,3 +7,4 @@ librosa
 scikit-learn
 joblib
 imageio-ffmpeg
+gunicorn
