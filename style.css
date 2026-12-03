@@ -1295,3 +1295,11 @@ h1>span:first-child{color:#e9dfff}.gradient-text{background:linear-gradient(95de
         gap: 10px;
     }
 }
+/* Compress only the hero section spacing */
+@media (min-width: 901px) {
+    .hero {
+        min-height: 500px;
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+}
